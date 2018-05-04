@@ -2,14 +2,11 @@
 
 Welcome to the dale wiki!
 
-# Tutorials
+# Projects
 
-To be added
+A list of projects that use dale:
 
-# Community
-
-Here you'll find links to Dale community related things.
-
-#### Unofficial IRC Channel
-
-Since there were no irc channel for dale, one was created on freenode with the channel name **##dale**. You can join it via webchat here [http://kiwiirc.com/client/irc.freenode.net/##dale](http://kiwiirc.com/client/irc.freenode.net/##dale)
+   * [mawled](http://github.com/tomhrr/mawled)
+   * [dale-opengl](http://github.com/porky11/dale-opengl)
+   * [dale-extensions](http://github.com/porky11/dale-extensions)
+   * [dale-linear-algebra](http://github.com/porky11/dale-linear-algebra)
